@@ -11,7 +11,8 @@
 <br><br>
 - :technologist:Me encanta usar el software como una solución para cada `Problema`.
 - :computer: Soy un programador competitivo...en busca de retos de alto impacto. 
-- :thinking:  Actualmente estoy abierto para un nuevos retos, este es MI CURRÍCULUM [CV.pdf_1_.pdf.pdf](https://github.com/user-attachments/files/35480834/CV.pdf_1_.pdf.pdf)
+- :thinking:  Actualmente estoy abierto para un nuevos retos, este es MI CURRÍCULUM [CV.pdf_1_.pdf.pdf](https://github.com/user-attachments/files/35495064/CV.pdf_1_.pdf.pdf)
+
 
 
 - :thinking: libros que leo y en los que me baso en conocimientos económicos y hobbit  https://drive.google.com/drive/folders/1k8cUuzE5bFr63NQksjpOrRWsN3PS_L8w?usp=drive_link
