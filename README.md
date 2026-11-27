@@ -114,7 +114,7 @@
   
   <br>
   
-   ✨ ir al mi repositorio :  [(https://github.com/jhoan28310576?tab=repositories)](https://github.com/josberson) ✨
+   ✨ ir al mi repositorio :  https://github.com/josberson ✨
 
 
   <!--
