@@ -18,6 +18,7 @@
 - :thinking: libros que leo y en los que me baso en conocimientos económicos y hobbit  https://drive.google.com/drive/folders/1k8cUuzE5bFr63NQksjpOrRWsN3PS_L8w?usp=drive_link
 - :computer: certificados digitales https://www.dropbox.com/scl/fo/48juwndv6aliiqqu9hfym/AEL0IdVINUKgsvpvDVMdhW0?rlkey=0rwxfegumthua5dfgrdeuk9wv&st=0qaa1zlc&dl=0
 <br>
+- :computer: ir al mi repositorio :  https://github.com/josberson ✨
 
 
 ### <picture> <img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Programming_Languages.gif?raw=true" width = 50px>  </picture>Programming language
